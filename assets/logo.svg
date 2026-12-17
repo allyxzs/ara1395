@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1395 logo">
+<rect x="18" y="34" width="204" height="158" rx="16" fill="#0f172a" stroke="#2563eb" stroke-width="6"/>
+<rect x="18" y="34" width="204" height="40" rx="16" fill="#2563eb"/>
+<circle cx="46" cy="54" r="8" fill="#38bdf8"/><circle cx="74" cy="54" r="8" fill="#dbeafe"/><circle cx="102" cy="54" r="8" fill="#93c5fd"/>
+<rect x="42" y="96" width="70" height="66" rx="8" fill="#1e3a8a" stroke="#38bdf8" stroke-width="3"/>
+<rect x="128" y="96" width="70" height="66" rx="8" fill="#172554" stroke="#2563eb" stroke-width="3"/>
+<text x="120" y="222" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#38bdf8">1395</text>
+</svg>
