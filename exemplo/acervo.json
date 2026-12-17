@@ -1,0 +1,15 @@
+{
+  "limit": 6,
+  "items": [
+    {"title": "First homepage sketch", "url": "https://www.museum.example/first-page/", "year": 1993, "theme": "origins", "quality": 7.0, "description": "Hand written page with links list and a guestbook, captured before frames existed anywhere on the public web."},
+    {"title": "Dial-up portal front page", "url": "http://portal.example/home?utm_source=old", "year": 1998, "theme": "portals", "quality": 8.0, "description": "Portal home with weather, chat rooms and classifieds, the daily starting point for a whole generation of new users."},
+    {"title": "Dial-up portal (mirror)", "url": "https://portal.example/home", "year": 1998, "theme": "portals", "quality": 6.0, "description": ""},
+    {"title": "Fan forum thread archive", "url": "https://forum.example/threads/final", "year": 2003, "theme": "communities", "quality": 9.0, "description": "Long running fan forum thread with signatures, avatars and moderation notes preserved across three platform migrations."},
+    {"title": "Photo blog daily series", "url": "https://photoblog.example/day-100", "year": 2006, "theme": "blogs", "quality": 8.5, "description": "One photo a day for a year, early camera phone images with short captions and a loyal comment circle."},
+    {"title": "Flash game splash page", "url": "https://games.example/arcade", "year": 2005, "theme": "games", "quality": 7.5, "description": "Arcade splash page with high score table and plugin warning, typical of browser games before mobile stores."},
+    {"title": "Community wiki main page", "url": "https://wiki.example/Main_Page", "year": 2009, "theme": "communities", "quality": 9.5, "description": "Community wiki front page showing featured article, recent changes and the editing culture that built it together."},
+    {"title": "Local newspaper homepage", "url": "https://gazette.example/", "year": 2012, "theme": "news", "quality": 6.5, "description": "Regional newspaper homepage with paywall banner and breaking news ticker from the print to digital transition years."},
+    {"title": "Indie web revival manifesto", "url": "https://indieweb.example/manifesto", "year": 2021, "theme": "origins", "quality": 8.0, "description": "Manifesto for personal websites and owning your content, linking back to the earliest homepage culture of the web."},
+    {"title": "Retro computing webring", "url": "https://webring.example/ring", "year": 1999, "theme": "communities", "quality": 5.5, "description": "Webring hub page."}
+  ]
+}
